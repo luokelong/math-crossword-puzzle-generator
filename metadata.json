@@ -1,0 +1,8 @@
+{
+  "name": "Math Crossword Puzzle Generator",
+  "description": "Customize operations, difficulty, layouts, answer key & themes. Generate crisp 100% vector printable interlocking math crossword puzzles for US Letter and A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
